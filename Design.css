@@ -1,0 +1,155 @@
+/*------------------------start Global css------------------------- */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+/*------------------------- end global css------------------------*/
+
+
+/* -------------------------start Header css---------------------- */
+header{
+    background-color: silver;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 6rem;
+    position: fixed;
+    margin-bottom: 2rem;
+    width: 100%;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+
+a{
+    color: rgb(61, 1, 1);
+    text-decoration: none;
+}
+
+nav{
+    display: flex;
+    gap: 2rem;
+}
+/* --------------------------end Header css---------------------- */
+
+
+
+
+/*---------------------------start main css------------------------ */
+section{
+    min-height: 100vh;
+    padding: 6rem;
+}
+
+.hero{
+    display: flex;
+    padding: 4rem 6rem;
+}
+.hero .left{
+    width: 50%;
+    display: grid;
+    align-items: center;
+    padding-right: 2rem;
+}
+.left div{
+    display: grid;
+    gap: 1rem;
+}
+.left div h1{
+    font-size: 50px;
+    color: goldenrod;
+    font-weight: 800;
+}
+.left div a{
+    display: flex;
+    justify-content: center;
+}
+.left div a button{
+    color: rgb(61, 1, 1);
+    width: 30%;
+    padding: 0.5rem;
+    border-radius: 10px;
+    margin: 1rem auto;
+}
+.left div a button:hover{
+    background-color: rgb(61, 1, 1);
+    color: white;
+    transition: ease-in 1s;
+}
+
+.hero .right{
+    width: 50%;
+    display: grid;
+    place-items: center;
+}
+.right img{
+    width: 100%;
+    border-radius: 15px;
+}
+
+
+/*---------------------------- end main css---------------------------- */
+
+
+/*---------------------------start products css------------------------ */
+.products{
+    background-color: rgb(104, 103, 103);
+}
+.products-container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 1rem;
+    
+}
+.products-container .card{
+    background-color:rgb(158, 158, 158);
+    border-radius: 10px;
+    padding: 1rem;
+}
+.products-container .card img{
+    width: 100%;
+}
+.products-container .card button:hover{
+    background-color: gold;
+    color:blue;
+    transition: ease-in 98ms;
+}
+
+/*---------------------------- end products css-------------------------- */
+
+/*------------------------------start about css ---------------------------*/
+
+.about{
+    background-color: silver;
+    color: rgb(61, 1, 1);
+}
+ .ife{
+    margin-bottom: 4rem;
+}
+.ada{
+    font-size: 80px;margin-bottom: 4rem;
+}
+
+
+
+/* -----------------------------end about css------------------------------ */
+
+/* --------------------------start footer css---------------------- */
+footer{
+    background-color: black;
+    color: white;
+    height: 20vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+        
+}
+
+
+
+
+
+/* --------------------------end footer css---------------------- */
